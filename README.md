@@ -28,3 +28,15 @@ software development workflows.
 ## Author
 
 coderemium
+
+## My Learning Progress
+
+I am currently learning:
+
+- Git fundamentals
+- GitHub repositories
+- Branching and merging
+- Version control
+- Markdown documentation
+
+This repository tracks my learning journey.
